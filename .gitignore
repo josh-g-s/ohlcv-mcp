@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Logs and scratch
+logs/
+*.log
+
+# Benchmark corpora
+.bench/
+
+# Local, machine-specific Claude Code settings
+.claude/settings.local.json

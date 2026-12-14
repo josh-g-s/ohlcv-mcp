@@ -1,0 +1,10 @@
+# Runtime
+#
+# Pinned to 2.x deliberately. The 1.x API differs substantially: FastMCP lived at
+# mcp.server.fastmcp rather than mcp.server.MCPServer, and model attributes were
+# camelCase (inputSchema, isError) rather than snake_case. A resolver picking 1.x
+# produces a server that fails to import.
+mcp>=2.0,<3
+
+# Development and test
+pytest>=8.0

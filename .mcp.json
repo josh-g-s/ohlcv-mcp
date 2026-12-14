@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ohlcv": {
+      "command": "python",
+      "args": ["src/main.py"],
+      "env": {
+        "DEV_MODE": "1",
+        "CACHE_SIZE": "256"
+      }
+    }
+  }
+}
